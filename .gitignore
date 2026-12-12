@@ -1,0 +1,6 @@
+# Installed packages: anyone can recreate them with 'npm install'
+node_modules/
+
+# Temporary files
+*.log
+out.txt

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>For You</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header><p id="to"></p></header>
+
+  <section class="player">
+    <div class="panda" id="panda">
+      <i class="ear l"></i><i class="ear r"></i>
+      <div class="disc"><div class="label" id="label"></div></div>
+      <i class="eye l"></i><i class="eye r"></i>
+    </div>
+    <h2 id="trackName"></h2>
+    <p id="note" class="note"></p>
+    <div class="bar"><input type="range" id="seek" min="0" max="1000" value="0" aria-label="进度"><span id="time">0:00</span></div>
+    <div class="ctrl">
+      <button id="prev" aria-label="上一首">⏮</button>
+      <button id="play" class="big" aria-label="播放/暂停">▶</button>
+      <button id="next" aria-label="下一首">⏭</button>
+    </div>
+  </section>
+
+  <ul id="list" class="list"></ul>
+</main>
+
+<div id="viewer" class="modal" hidden>
+  <button id="close" class="x" aria-label="关闭">✕</button>
+  <div id="flip" class="flip" role="button" tabindex="0" aria-label="翻面">
+    <div class="inner">
+      <div class="face front" id="img1Face"></div>
+      <div class="face back" id="img2Face"></div>
+    </div>
+  </div>
+</div>
+
+<div id="lock" class="modal" hidden>
+  <div class="card">
+    <p class="k">🔒 Hidden Track</p>
+    <p id="riddle"></p>
+    <label class="slotbox">
+      <span id="slots" class="slots" aria-hidden="true"></span>
+      <input id="answer" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="答案">
+    </label>
+    <p id="hint" class="note"></p>
+    <p id="wrong" class="wrong"></p>
+    <div class="row"><button id="submit" class="gold">解锁</button><button id="cancel">先不了</button></div>
+  </div>
+</div>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
