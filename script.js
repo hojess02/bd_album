@@ -83,7 +83,7 @@ function renderList() {
   C.tracks.forEach((t, i) => {
     if (!visible(i)) return;
     const li = document.createElement('li');
-    li.textContent = unlocked(i) ? t.name : '🔒 ???';
+    li.textContent = unlocked(i) ? t.name : '🔒';
     if (i === cur) li.className = 'active';
     li.onclick = () => select(i, true);
     $('list').appendChild(li);

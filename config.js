@@ -30,9 +30,9 @@ const CONFIG = {
 My colour unfolds as the seasons turn,
 Follow the arrival of spring,
 Until I return to the earth.`,
-        answer: "GOLDEN HOURS",
+        answer: "GOLDEN HOUR",
         hint: "Hint: A specific time period of a day",
-        wrong: "Try again or ask me"
+        wrong: "Try again (or ask me ^^)"
       }
     }
   ]
