@@ -4,3 +4,8 @@ node_modules/
 # Temporary files
 *.log
 out.txt
+.kiro/
+tests/
+package.json
+package-lock.json
+
